@@ -2,7 +2,7 @@
 
 A small web app that compares **Germany, Canada, the USA and Spain** for a master's degree, based on your yearly budget and what matters to you (low cost vs. time to work after studying).
 
-**Live app:** [add your Streamlit link here after deploying]
+**Live app:** [https://heer-study-abroad-explorer.streamlit.app/]
 
 ## What it does
 - Shows yearly cost (tuition + living) for each country
